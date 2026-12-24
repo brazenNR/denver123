@@ -81,7 +81,7 @@ function MusicPlayer({ isPlaying, onToggle }: { isPlaying: boolean; onToggle: ()
       <div style={{ position: 'fixed', top: '-9999px', left: '-9999px', opacity: 0, pointerEvents: 'none' }}>
         {isPlaying && (
           <iframe
-            src={`https://www.youtube.com/embed/uo33QyBaZ4w?autoplay=1&loop=1&playlist=uo33QyBaZ4w&controls=0&showinfo=0`}
+            src={`https://www.youtube.com/embed/pKFd12id5oQ?autoplay=1&loop=1&playlist=pKFd12id5oQ&controls=0&showinfo=0`}
             allow="autoplay; encrypted-media"
             title="Background Music"
             style={{ width: '1px', height: '1px' }}
