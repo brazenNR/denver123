@@ -15,7 +15,7 @@ const LILY_IMAGES = [
 const MESSAGES = [
   "You make ordinary days feel extraordinary.",
   "If I could give you one thing, it would be the ability to see yourself through my eyes.",
-  "Like these flowers, my appreciation for you continues to bloom.",
+  "I'll love you forevermore until my last breath.",
   "Some people make the world a little more beautiful just by being in it.",
   "This bouquet is a little reminder that you are appreciated.",
   "No matter how many flowers bloom, you will always be special.",
